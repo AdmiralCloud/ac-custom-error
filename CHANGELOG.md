@@ -1,3 +1,12 @@
+## [2.0.14](https://github.com/admiralcloud/ac-custom-error/compare/v2.0.13..v2.0.14) (2026-12-31 11:53:35)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [9fb2d504a1e317b9ef6f2af4f298960a8e5220d3](https://github.com/admiralcloud/ac-custom-error/commit/9fb2d504a1e317b9ef6f2af4f298960a8e5220d3)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
 ## [2.0.13](https://github.com/admiralcloud/ac-custom-error/compare/v2.0.12..v2.0.13) (2026-12-30 19:46:24)
 
 
